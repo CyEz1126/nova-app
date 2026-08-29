@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <link rel="manifest" href="manifest.json">
+
+<meta name="theme-color" content="#7357ff">
+
+<meta name="mobile-web-app-capable" content="yes">
+
+<meta name="apple-mobile-web-app-capable" content="yes">
+
+<meta name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent">
+
+<link rel="icon" href="icon-192.png">
+
+<meta name="theme-color" content="#7357ff">
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    >
+
+    <title>Nova App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- APP -->
+
+    <div class="app">
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <div>
+                <p class="greeting">Good morning</p>
+                <h1>Hi, Ambazio 👋</h1>
+            </div>
+
+            <button class="icon-btn" id="themeBtn">
+                🌙
+            </button>
+
+        </header>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main>
+
+            <!-- HOME -->
+
+            <section class="page active" id="homePage">
+
+                <!-- SEARCH -->
+
+                <div class="search-box">
+
+                    <span>🔎</span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search something..."
+                    >
+
+                </div>
+
+
+                <!-- HERO CARD -->
+
+                <div class="hero-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80"
+                        alt="Workspace"
+                    >
+
+                    <div class="hero-overlay">
+
+                        <p>FEATURED</p>
+
+                        <h2>
+                            Create something
+                            amazing.
+                        </h2>
+
+                        <button class="hero-btn">
+                            Explore
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- SECTION TITLE -->
+
+                <div class="section-header">
+
+                    <h2>Popular</h2>
+
+                    <button>
+                        See all
+                    </button>
+
+                </div>
+
+
+                <!-- CARDS -->
+
+                <div class="cards" id="cards">
+
+                    <article class="card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80"
+                            alt="Laptop"
+                        >
+
+                        <div class="card-info">
+
+                            <span>Technology</span>
+
+                            <h3>Build your ideas</h3>
+
+                            <p>Start creating today.</p>
+
+                        </div>
+
+                        <button class="favorite">
+                            ♡
+                        </button>
+
+                    </article>
+
+
+                    <article class="card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=600&q=80"
+                            alt="Desk"
+                        >
+
+                        <div class="card-info">
+
+                            <span>Productivity</span>
+
+                            <h3>Stay productive</h3>
+
+                            <p>Make every day count.</p>
+
+                        </div>
+
+                        <button class="favorite">
+                            ♡
+                        </button>
+
+                    </article>
+
+
+                    <article class="card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80"
+                            alt="Coding"
+                        >
+
+                        <div class="card-info">
+
+                            <span>Development</span>
+
+                            <h3>Learn coding</h3>
+
+                            <p>Turn ideas into apps.</p>
+
+                        </div>
+
+                        <button class="favorite">
+                            ♡
+                        </button>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- EXPLORE -->
+
+            <section class="page" id="explorePage">
+
+                <div class="page-title">
+
+                    <p>DISCOVER</p>
+
+                    <h2>Explore</h2>
+
+                </div>
+
+                <div class="explore-grid">
+
+                    <div class="explore-card large">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80"
+                            alt="Team"
+                        >
+
+                        <div>
+                            <h3>Creative Work</h3>
+                            <p>Ideas, people and inspiration.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="explore-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=700&q=80"
+                            alt="Code"
+                        >
+
+                        <div>
+                            <h3>Coding</h3>
+                            <p>Learn something new.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="explore-card">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=80"
+                            alt="Nature"
+                        >
+
+                        <div>
+                            <h3>Inspiration</h3>
+                            <p>Find your next idea.</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FAVORITES -->
+
+            <section class="page" id="favoritePage">
+
+                <div class="page-title">
+
+                    <p>YOUR COLLECTION</p>
+
+                    <h2>Favorites</h2>
+
+                </div>
+
+                <div id="favoriteList">
+
+                    <div class="empty">
+
+                        <div>♡</div>
+
+                        <h3>No favorites yet</h3>
+
+                        <p>
+                            Tap the heart on a card
+                            to save it here.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PROFILE -->
+
+            <section class="page" id="profilePage">
+
+                <div class="profile">
+
+                    <div class="profile-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=400&q=80"
+                            alt="Profile"
+                        >
+
+                    </div>
+
+                    <h2>Ambazio</h2>
+
+                    <p>@ambazio</p>
+
+                    <div class="stats">
+
+                        <div>
+                            <strong>24</strong>
+                            <span>Saved</span>
+                        </div>
+
+                        <div>
+                            <strong>12</strong>
+                            <span>Projects</span>
+                        </div>
+
+                        <div>
+                            <strong>8</strong>
+                            <span>Ideas</span>
+                        </div>
+
+                    </div>
+
+                    <button class="edit-btn">
+                        Edit Profile
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- BOTTOM NAVIGATION -->
+
+        <nav class="bottom-nav">
+
+            <button
+                class="nav-item active"
+                data-page="homePage"
+            >
+
+                <span>⌂</span>
+                <small>Home</small>
+
+            </button>
+
+
+            <button
+                class="nav-item"
+                data-page="explorePage"
+            >
+
+                <span>◉</span>
+                <small>Explore</small>
+
+            </button>
+
+
+            <button
+                class="nav-item"
+                data-page="favoritePage"
+            >
+
+                <span>♡</span>
+                <small>Favorites</small>
+
+            </button>
+
+
+            <button
+                class="nav-item"
+                data-page="profilePage"
+            >
+
+                <span>●</span>
+                <small>Profile</small>
+
+            </button>
+
+        </nav>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
